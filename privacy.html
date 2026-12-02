@@ -15,11 +15,12 @@
   table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 0.95rem; }
   th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--lijn); }
   th { color: var(--grijs); font-weight: 600; }
+  hr { border: 0; border-top: 1px solid var(--lijn); margin: 48px 0 24px; }
 </style>
 </head>
 <body>
 <h1>Privacyverklaring Ritje</h1>
-<p><em>Laatst bijgewerkt: 1 december 2026</em></p>
+<p><em>Laatst bijgewerkt: 2 december 2026</em> · <a href="#english" lang="en">English version</a></p>
 <p>Ritje is een app waarmee je uitrekent wat een autorit kost en wat iedere meerijder jou verschuldigd is. In deze verklaring lees je welke gegevens de app gebruikt en wat ermee gebeurt.</p>
 <h2>In het kort</h2>
 <ul>
@@ -48,7 +49,7 @@
 <table>
 <tr><th>Wanneer</th><th>Wat wordt verstuurd</th><th>Naar wie</th></tr>
 <tr><td>Je zoekt een kenteken op</td><td>Het kenteken</td><td>RDW (open data van de overheid)</td></tr>
-<tr><td>Je vult "Over jou" in (leeftijd en geslacht; mag je overslaan)</td><td>Niets: dit blijft op je telefoon en gaat nergens heen. Alleen jij kunt het zien, bij Instellingen, en wissen</td><td>Niemand</td></tr>
+<tr><td>Je vult "Over jou" in (leeftijd en geslacht; mag je overslaan)</td><td>Niets, tenzij je zelf "Anoniem delen met Ritje" aanzet (staat standaard uit). Dan gaan alleen je leeftijdsgroep en geslacht mee met de anonieme gebruiksstatistiek, zie hieronder. Je precieze leeftijd gaat nooit mee</td><td>Niemand; met de schakelaar aan: PostHog (EU)</td></tr>
 <tr><td>Je typt een adres</td><td>De tekst die je typt</td><td>PDOK (adressendienst van de overheid) voor Nederland. Voor adressen buiten Nederland en plekken met een naam gaat de tekst via onze server naar HERE (HERE Global B.V., Nederland), en als HERE niet antwoordt naar Photon (komoot GmbH, Duitsland; adressendienst op basis van OpenStreetMap)</td></tr>
 <tr><td>De app haalt de brandstofprijs op</td><td>Niets over jou</td><td>CBS (open data van de overheid)</td></tr>
 <tr><td>Je berekent de afstand van een route</td><td>De coördinaten van het begin- en eindpunt</td><td>De server van Ritje, en van daaruit HERE Technologies (routedienst met verkeer en tol, Nederland). Werkt HERE niet, dan OpenRouteService (Duitsland) of OSRM</td></tr>
@@ -97,5 +98,88 @@
 <p>Je hebt volgens de wet (AVG) het recht om te vragen welke gegevens wij van je hebben. Omdat wij geen gegevens bewaren waarmee we je kunnen herkennen, is het antwoord daarop in de praktijk: geen. Ben je het niet eens met hoe wij met gegevens omgaan, dan kun je een klacht indienen bij de Autoriteit Persoonsgegevens.</p>
 <h2>Wijzigingen</h2>
 <p>Als de app verandert, kan deze verklaring ook veranderen. De datum bovenaan laat zien wanneer de tekst voor het laatst is aangepast.</p>
+
+<hr>
+<section id="english" lang="en">
+<h1>Ritje privacy policy</h1>
+<p><em>Last updated: 2 December 2026</em> · <a href="#" lang="nl">Nederlandse versie</a></p>
+<p>This is a translation of the Dutch text above. If the two differ, the Dutch text applies. Ritje is an app that works out what a car trip costs and what each passenger owes you. This policy explains which data the app uses and what happens to it.</p>
+<h2>In short</h2>
+<ul>
+<li>You do not need an account.</li>
+<li>Almost everything you enter stays on your own phone.</li>
+<li>Ritje has no ads. The app counts anonymously how it is used; you can turn that off.</li>
+<li>We do not sell or share data.</li>
+</ul>
+<h2>Who is responsible?</h2>
+<p>Ritje is made by Jesse Veeken. For any question about your privacy, email <a href="mailto:ritje.app@gmail.com">ritje.app@gmail.com</a>.</p>
+<h2>What stays on your phone</h2>
+<p>The following data is only stored on your own phone. We cannot access it.</p>
+<table>
+<tr><th>Data</th><th>Used for</th></tr>
+<tr><td>Your name and IBAN</td><td>To put in a payment request</td></tr>
+<tr><td>Names of your passengers</td><td>To add trips to their tab</td></tr>
+<tr><td>Your trips, amounts and payments</td><td>To keep track of who still owes what</td></tr>
+<tr><td>Your car (number plate, make, fuel consumption)</td><td>So you do not have to look it up again</td></tr>
+<tr><td>How many kilometres of your last 20 GPS trips you drove calmly, normally, fast or sporty (not where and not when)</td><td>To estimate consumption for a trip without GPS</td></tr>
+<tr><td>Your home address, recent places and your last trip</td><td>To fill in a route faster</td></tr>
+<tr><td>Your settings and message text</td><td>So the app remembers how you use it</td></tr>
+</table>
+<p>If you delete the app, this data is gone too. We have no copy.</p>
+<h2>What the app requests from other services</h2>
+<p>For a few features the app fetches information over the internet. Only what is needed is sent. Your name, your IBAN and the names of your passengers are never sent.</p>
+<table>
+<tr><th>When</th><th>What is sent</th><th>To whom</th></tr>
+<tr><td>You look up a number plate</td><td>The number plate</td><td>RDW (Dutch vehicle authority, government open data)</td></tr>
+<tr><td>You fill in "About you" (age and gender; you can skip it)</td><td>Nothing, unless you turn on "Share anonymously with Ritje" yourself (off by default). Then only your age group and gender are added to the anonymous usage statistics, see below. Your exact age is never sent</td><td>No one; with the switch on: PostHog (EU)</td></tr>
+<tr><td>You type an address</td><td>The text you type</td><td>PDOK (Dutch government address service) for the Netherlands. For addresses outside the Netherlands and named places, the text goes via our server to HERE (HERE Global B.V., the Netherlands), and if HERE does not answer, to Photon (komoot GmbH, Germany; address service based on OpenStreetMap)</td></tr>
+<tr><td>The app fetches the fuel price</td><td>Nothing about you</td><td>CBS (Statistics Netherlands, government open data)</td></tr>
+<tr><td>You calculate the distance of a route</td><td>The coordinates of the start and end point</td><td>Ritje's server, and from there HERE Technologies (routing service with traffic and tolls, the Netherlands). If HERE does not work: OpenRouteService (Germany) or OSRM</td></tr>
+<tr><td>You choose "Current location"</td><td>The coordinates of where you are at that moment, to find the matching address</td><td>PDOK; outside the Netherlands also Photon</td></tr>
+<tr><td>You stop a recorded trip</td><td>The coordinates of the start and end of the trip, to find the matching addresses</td><td>PDOK; outside the Netherlands also Photon</td></tr>
+<tr><td>You stop a recorded trip</td><td>At most 200 points of the driven route (only the places, no times and no speeds), to determine tolls along the way (tunnels, péage, vignettes) and the speed limits along the route. The points are not stored</td><td>Ritje's server, and from there HERE Technologies</td></tr>
+<tr><td>You choose an address as destination</td><td>Only the area of about 4 by 5 km that contains the destination, to fetch the parking zones. Your address itself is not sent</td><td>Ritje's server</td></tr>
+<tr><td>You choose a starting point outside the Netherlands</td><td>Nothing about you: the app only fetches the list of average fuel prices per EU country</td><td>Ritje's server</td></tr>
+</table>
+<h2>Your location</h2>
+<p>Ritje uses your location at two moments, both only when you ask for it yourself:</p>
+<ul>
+<li><strong>"Current location":</strong> the app asks once where you are, to fill in the start or destination. The position is not stored afterwards.</li>
+<li><strong>"Start trip":</strong> the app follows where you drive until you tap "Stop trip", also when the screen is off or you use another app. For this your phone asks permission for background location (on iPhone "Always"). The GPS points of the trip stay on your phone and are used to count the kilometres driven and to look up the start and end address. When you stop the trip, the app sends a thinned-out version of the route (at most 200 points, only the places) once to our server to determine tolls and the speed limits along the route; those points are not stored. On your phone the app then compares, per part of the trip, how fast you drove against that speed limit and how hard you accelerated and braked (from the speed your phone measures), and uses this to estimate your driving style: calm, normal, fast or reckless. That comparison only happens on your phone: your speed is not sent anywhere. Your driving style is only shown under "How we worked it out" on your own screen, not in the payment request or the message to your passengers. After that the points on your phone are deleted; only the distance, the duration, the tolls, the addresses and the number of kilometres per driving style remain. If the car stands still for half an hour, the app stops the trip by itself.</li>
+</ul>
+<p>Outside those moments the app never asks for your location. Ritje does not track you and does not send your location to us. You can withdraw permission at any time in your phone's settings; the app keeps working, you just type addresses yourself.</p>
+<p>Our website (ritje-app.nl) is served by GitHub Pages (GitHub, Inc., United States); like any host, GitHub sees the IP address of your connection. On our website you can type two addresses in the example. What you type goes via our server to PDOK and HERE (or Photon) for suggestions, and the chosen points go to our server for the distance, without your name; we do not store them, except for one day as a cache for the same route. As with any website visit, a service sees the IP address of your internet connection. For the routing services (HERE, OpenRouteService, OSRM) that is the address of our server, not yours.</p>
+<h2>Ritje's server</h2>
+<p>The distance of a route is calculated via our own server. It runs at Expo (EAS Hosting).</p>
+<ul>
+<li>The server receives two coordinates, without your name or anything else that identifies you.</li>
+<li>To prevent abuse, the server counts how many requests come in per IP address. That count is only kept briefly in memory and is not stored.</li>
+<li>The result of a route (distance and travel time) is kept for at most one day, so the same route does not have to be calculated again. It contains nothing about who requested the route.</li>
+<li>As a hosting provider, Expo may log technical data of requests, such as time and IP address.</li>
+</ul>
+<h2>Anonymous usage statistics</h2>
+<p>To know whether the app works and what to improve, the app counts a few events: the app was opened, a trip was completed, a payment request was shared, a trip recording was started. We use PostHog for this, with servers in the European Union.</p>
+<ul>
+<li>No name, address, number plate, IBAN or route is sent. For a completed trip we only send the rounded number of kilometres, the number of passengers and whether it was a return trip.</li>
+<li>What is sent: the app language, the app version, the type of phone and the operating system version. PostHog derives the country, region and city from the IP address and does not store the IP address itself with the event.</li>
+<li>Your phone gets a random number that is only stored on your phone, so we can count how many different people use the app. That number cannot be linked to you.</li>
+<li>Your age group (for example "18-24", never your exact age) and your gender are only sent if you turn on "Share anonymously with Ritje" under "About you". It is off by default.</li>
+<li>Do you not want to be counted at all? Turn off "Anonymous usage statistics" in Settings. The app then sends nothing.</li>
+<li>The website (ritje-app.nl) also counts anonymously: that someone visited the site (and whether that was via the link in a payment request) and that someone used the example calculation. Without cookies, without a name, without an IP address in the count and without the addresses of the example.</li>
+</ul>
+<h2>Sharing a payment request</h2>
+<p>When you send a payment request, you choose which app to use, for example WhatsApp. The message, with your name and IBAN if you filled them in, then goes to that app and to the recipient. The terms of that app apply. Ritje itself does not send the message and does not store it on a server.</p>
+<h2>Data about your passengers</h2>
+<p>You enter the names of your passengers yourself. Those names stay on your phone and are not sent to us or anyone else. You can delete a passenger and their trips in the app at any time.</p>
+<h2>Viewing or deleting your data</h2>
+<p>Because your data is on your own phone, you are in control of it:</p>
+<ul>
+<li><strong>View and change:</strong> in the app, under Passengers and Settings.</li>
+<li><strong>Delete:</strong> delete individual items in the app, or delete the app to erase everything.</li>
+</ul>
+<p>Under the law (GDPR) you have the right to ask which data we hold about you. Because we do not store data that can identify you, the answer in practice is: none. If you disagree with how we handle data, you can file a complaint with the Dutch Data Protection Authority (Autoriteit Persoonsgegevens).</p>
+<h2>Changes</h2>
+<p>If the app changes, this policy may change too. The date at the top shows when the text was last updated.</p>
+</section>
 </body>
 </html>
